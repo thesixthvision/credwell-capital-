@@ -1,0 +1,40 @@
+loan-website/
+├── database/
+│   └── schema.sql
+├── backend/
+│   ├── .env                  ← secrets (never commit to Git)
+│   ├── .htaccess             ← blocks direct access to dotfiles
+│   ├── composer.json
+│   ├── public/
+│   │   ├── index.php         ← the only entry point (router)
+│   │   └── .htaccess         ← sends all requests to index.php
+│   └── src/
+│       ├── db.php
+│       ├── helpers.php
+│       └── handlers/
+│           ├── auth.php
+│           ├── loans.php
+│           └── admin.php
+└── frontend/                 ← created by Vite
+    ├── .env
+    ├── package.json
+    └── src/
+        ├── api/client.js
+        ├── context/AuthContext.jsx
+        ├── utils/emi.js
+        ├── components/
+        │   ├── Navbar.jsx
+        │   ├── Footer.jsx
+        │   ├── ProtectedRoute.jsx
+        │   └── EmiCalculator.jsx
+        ├── pages/
+        │   ├── Home.jsx
+        │   ├── Products.jsx
+        │   ├── Apply.jsx
+        │   ├── Login.jsx
+        │   ├── Register.jsx
+        │   ├── Dashboard.jsx
+        │   └── Admin.jsx
+        ├── styles/global.css
+        ├── App.jsx
+        └── main.jsx
